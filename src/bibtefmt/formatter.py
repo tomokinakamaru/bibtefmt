@@ -45,8 +45,7 @@ def assign_keys(entries):
         for year in idx[auth]:
             es = idx[auth][year]
             if year is None:
-                typ, _, tags = es[0]
-                out.append([typ, auth, tags])
+                out.extend(es)
             elif len(es) == 1:
                 typ, _, tags = es[0]
                 key = f"{auth}{year}"
